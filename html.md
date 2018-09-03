@@ -1,6 +1,8 @@
 # HTML
 
-## HTML
+## BASIC
+
+'''
 <!DOCTYPE html>
 <html>
 <head> 
@@ -19,6 +21,7 @@
 
 </body>
 </html>
+...
 ##BASIC
 
 XXXXXXX
