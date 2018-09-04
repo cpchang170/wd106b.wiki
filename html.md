@@ -30,10 +30,15 @@
 1. option 4
 1. option 5  
 
-##FORM
 ![](http://www.runoob.com/wp-content/uploads/2013/07/pic_html5.gif)
+##與老師的專案同步
+* https://gist.github.com/CristinaSolana/1885435
+```
+$ git remote add upstream git://github.com/cccnqu/wd106b.git
+$ git fetch upstream
+$ git pull upstream master
+再推回你自己的 github 中
 
-
-*XXXXXX*  
-**XXXXXX**  
+$ git push origin master
+```
 #TABLE
