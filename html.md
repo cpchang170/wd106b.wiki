@@ -28,9 +28,8 @@
 1. option 2
 1. option 3
 1. option 4
-1. option 5  
-
-![](http://www.runoob.com/wp-content/uploads/2013/07/pic_html5.gif)
+1. option 5    
+![](http://www.runoob.com/wp-content/uploads/2013/07/pic_html5.gif)  
 ##與老師的專案同步
 * https://gist.github.com/CristinaSolana/1885435
 ```
